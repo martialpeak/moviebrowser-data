@@ -1,20 +1,20 @@
 {
  "schema": 3,
- "version": "f4ab82aa808fe2bb",
- "generated_at": "2026-12-14T15:59:43.172506+00:00",
+ "version": "9420f04f38efd26a",
+ "generated_at": "2026-12-14T19:05:14.005298+00:00",
  "counts": {
   "movies": 4492,
   "actors": 25062,
   "movies_with_poster": 4488,
-  "actors_with_photo": 22010
+  "actors_with_photo": 22022
  },
  "data_files": [
   {
    "path": "data/movies-00.json",
    "records": 500,
    "size": 1625992,
-   "gzip_size": 388773,
-   "sha256": "4bbe0b462b6ce0ba2bc61d7bff087cd4d69afe5ec4a8f3250cbb21c22b8b2d5c",
+   "gzip_size": 387828,
+   "sha256": "de35813861e63ab0a5f03548eee4a756b6d8f4659ea3b5323ec2cc079119052b",
    "first_key": 182,
    "last_key": 685
   },
@@ -22,8 +22,8 @@
    "path": "data/movies-01.json",
    "records": 500,
    "size": 1787700,
-   "gzip_size": 471418,
-   "sha256": "5c7ba87b2eacdd86e84a5caf5a5d9626b2d64046a96a73fa5003f6ea8cc3ab39",
+   "gzip_size": 470110,
+   "sha256": "739a9ec8a338ce6752b269de73e497cb87aea09d8fa8818b73313602277772ef",
    "first_key": 686,
    "last_key": 1186
   },
@@ -31,8 +31,8 @@
    "path": "data/movies-02.json",
    "records": 500,
    "size": 1731614,
-   "gzip_size": 483923,
-   "sha256": "3256e1299c392ca961729df856e8cf7df724e6655195b34985167e3662143217",
+   "gzip_size": 482460,
+   "sha256": "d34af91755b656eda01b8021baf30b4e8c98b969a76563aa40f80a093430f441",
    "first_key": 1187,
    "last_key": 1691
   },
@@ -40,8 +40,8 @@
    "path": "data/movies-03.json",
    "records": 500,
    "size": 1574656,
-   "gzip_size": 425057,
-   "sha256": "5ef9026bc04fe160540f73f400080253502a8f60f6bf93c0f590d052586f2be1",
+   "gzip_size": 423734,
+   "sha256": "17525735a3606911159d581e64cc23403d5613460f1c1773fff90b70e242da7a",
    "first_key": 1692,
    "last_key": 2194
   },
@@ -49,8 +49,8 @@
    "path": "data/movies-04.json",
    "records": 500,
    "size": 1099594,
-   "gzip_size": 263340,
-   "sha256": "3a9b712edf2e9a048fc3f2f21be64eaa53e122903f5146930b1eb5a4454a51a7",
+   "gzip_size": 262556,
+   "sha256": "feef12bf8f5a5d11bddf16873803d42936ba2683dffff9bdfdc105985c512901",
    "first_key": 2195,
    "last_key": 2694
   },
@@ -58,8 +58,8 @@
    "path": "data/movies-05.json",
    "records": 500,
    "size": 1123910,
-   "gzip_size": 240700,
-   "sha256": "a633b18c261ada727d19670653eb5aa1276da5539dd466fa22022b0e5c7a1e60",
+   "gzip_size": 240633,
+   "sha256": "25c95633ac641c6747ec172fbc40a804476b8ea00fd23f442905e9c7eeddaee0",
    "first_key": 2695,
    "last_key": 3194
   },
@@ -67,8 +67,8 @@
    "path": "data/movies-06.json",
    "records": 500,
    "size": 1373633,
-   "gzip_size": 313400,
-   "sha256": "08d7387d7993179f1261d62a85ac1bffc80c03b9d263c53e9fb9ea2f86d58d1b",
+   "gzip_size": 313114,
+   "sha256": "57015ab97c39fb52571f289567980ff4f1f93a71d18d9def6a49add5b7ca4dc2",
    "first_key": 3195,
    "last_key": 3694
   },
@@ -76,8 +76,8 @@
    "path": "data/movies-07.json",
    "records": 500,
    "size": 1364932,
-   "gzip_size": 330609,
-   "sha256": "62c61490a2b116f007d5e17fc4f9171d40311f1599885ecba0752aa47e0e9f97",
+   "gzip_size": 329849,
+   "sha256": "917e3ffd1477c734291d9ec172e65c0c4dfb850e4475423207d916dcb6525795",
    "first_key": 3695,
    "last_key": 4194
   },
@@ -85,125 +85,125 @@
    "path": "data/movies-08.json",
    "records": 492,
    "size": 1037882,
-   "gzip_size": 237454,
-   "sha256": "c2ac93e90620ff6bb01d30b975564c556e53088dfb62e51ded635b26dc243131",
+   "gzip_size": 237127,
+   "sha256": "da1efb96ba73ff5c19d9274c2718d80b3dcef87cf246807b276e55f3efb51cb9",
    "first_key": 4195,
    "last_key": 4690
   },
   {
    "path": "data/actors-00.json",
    "records": 2000,
-   "size": 1728419,
-   "gzip_size": 353437,
-   "sha256": "fb7d56cdd9fb18e6ae31556b4be4f5299625d7bc2379646086e5009e4e527382",
+   "size": 1729196,
+   "gzip_size": 351578,
+   "sha256": "effd6f8558253f96043b62ab68900775fa2a37db95dac35ee74d83d2a39a0159",
    "first_key": "'jeeva' ravi",
    "last_key": "bobby schofield"
   },
   {
    "path": "data/actors-01.json",
    "records": 2000,
-   "size": 1794978,
-   "gzip_size": 366101,
-   "sha256": "25a2050bab44a3b11aca32c2b572b3da2235add6e6ad2426034f8a4f59a64625",
+   "size": 1795293,
+   "gzip_size": 364274,
+   "sha256": "afc556b528ebe7669aa565dd47cdaa1636a3201bac74fd16d998f54488740303",
    "first_key": "bobby simha",
    "last_key": "eric edelstein"
   },
   {
    "path": "data/actors-02.json",
    "records": 2000,
-   "size": 1751583,
-   "gzip_size": 362094,
-   "sha256": "486eebb74a55eb2449090e3c0c54da319727b2164d188131badfd155f88663ef",
+   "size": 1752171,
+   "gzip_size": 360362,
+   "sha256": "06fc7d4dedb9a68a2300949fcdd70657fc5a1443c689cb6954a75e9a3377fc38",
    "first_key": "eric francis melaragni",
    "last_key": "jeff pope"
   },
   {
    "path": "data/actors-03.json",
    "records": 2000,
-   "size": 1730945,
-   "gzip_size": 350603,
-   "sha256": "5bf633caf0850d04d19dc753fef55bfdfd70fe59d31a9cd170b7778ed8381e88",
+   "size": 1731512,
+   "gzip_size": 349046,
+   "sha256": "493316cbd043bd2d42ee18d97c3af4e2282426647f64c80e51e2468b67f23d3c",
    "first_key": "jeff ross",
    "last_key": "lucas edwards"
   },
   {
    "path": "data/actors-04.json",
    "records": 2000,
-   "size": 1758074,
-   "gzip_size": 359117,
-   "sha256": "df88d098da24ff0eb401f7063fc19a4045f8679d0e4802f75afbd226e244c645",
+   "size": 1758683,
+   "gzip_size": 357493,
+   "sha256": "310e182239149ba4af8c601722716852eaaa5c167f7d52b9747c892ab2cecd50",
    "first_key": "lucas ferraro",
    "last_key": "nyla usha"
   },
   {
    "path": "data/actors-05.json",
    "records": 2000,
-   "size": 1683314,
-   "gzip_size": 339289,
-   "sha256": "26f08f5c2c372c7221f6f6872edf918d4be588054fbed96a5cefce68ab15724b",
+   "size": 1683881,
+   "gzip_size": 337714,
+   "sha256": "b05f741eae32eef7180e93443bc13fd9d0fc7db71cba1bf31fb8c2fbe1f232f2",
    "first_key": "nyle cavazos garcia",
    "last_key": "sartaaj kakkar"
   },
   {
    "path": "data/actors-06.json",
    "records": 2000,
-   "size": 1708602,
-   "gzip_size": 349812,
-   "sha256": "893e3748b549efcb485aa861d8d61b3e572e7317ad017f8cea33ebfb501c1b25",
+   "size": 1709253,
+   "gzip_size": 348242,
+   "sha256": "53cd60bc79dad0a7a2bf62ac15c6a0632025a466e9d23501f4cfe3917e4a10da",
    "first_key": "sarvesh mewara",
    "last_key": "wanda sykes"
   },
   {
    "path": "data/actors-07.json",
    "records": 2000,
-   "size": 2472072,
-   "gzip_size": 498087,
-   "sha256": "9d448d3da9349fe0cba0637ef88e7a6b328dd07ab36d09d844c499e6d2c4da61",
+   "size": 2469855,
+   "gzip_size": 497361,
+   "sha256": "db711b9143c8d821091c64a833d9be7e1b01696f8702780104080e7d353aeb21",
    "first_key": "wang anyu",
    "last_key": "اوته فون مونچو-پول"
   },
   {
    "path": "data/actors-08.json",
    "records": 2000,
-   "size": 2707808,
-   "gzip_size": 544692,
-   "sha256": "b9307dca901066935da2f39e4f9ea250a53bec23ae6994f3e848629b37ce8cf6",
+   "size": 2704922,
+   "gzip_size": 544323,
+   "sha256": "48262efdfe4bf5d7b1ded92fa91567db1bf1c043bfb876cd98c0877a9a45b1ef",
    "first_key": "اوتو آبه",
    "last_key": "جیلیان دیون"
   },
   {
    "path": "data/actors-09.json",
    "records": 2000,
-   "size": 2671296,
-   "gzip_size": 539913,
-   "sha256": "ce3965bd7665b0147ebcc060ac534eb3444f105c856aea8814ffbd9638315a8c",
+   "size": 2667792,
+   "gzip_size": 539639,
+   "sha256": "f44810e4f57f9afdb02dfa6cd9a92f9b55c5cb44f59753b4649e1e46a7cc7fe5",
    "first_key": "جیلیان زینسر",
    "last_key": "شک سو"
   },
   {
    "path": "data/actors-10.json",
    "records": 2000,
-   "size": 2566752,
-   "gzip_size": 513904,
-   "sha256": "cdeb306c258f912a952479b9457237fede96f4d061781c2bb4420ae4f7a9efae",
+   "size": 2563356,
+   "gzip_size": 513452,
+   "sha256": "88a3de7e79d4a4bec87b918f83a7ad08261c8510ba2e8a3efef08d2645ffc9d5",
    "first_key": "شکیب شجره",
    "last_key": "هامبرلی گونزالس"
   },
   {
    "path": "data/actors-11.json",
    "records": 2000,
-   "size": 2679919,
-   "gzip_size": 537567,
-   "sha256": "7d20dfd9f988ec1666835dd9a2e29b64a35d84455f6e8edbe37adbb1c84663bf",
+   "size": 2676901,
+   "gzip_size": 537179,
+   "sha256": "3c93f15d15104dc6c8b695f062f285bf275037ae64615f792a12aec5d6d45448",
    "first_key": "هاموری ایلدیکو",
    "last_key": "گری بوزی"
   },
   {
    "path": "data/actors-12.json",
    "records": 1062,
-   "size": 1211017,
-   "gzip_size": 244978,
-   "sha256": "07fc7745380ba0187a0206b9164c079b0312552c2056fc891e452b856e0400b2",
+   "size": 1210519,
+   "gzip_size": 245019,
+   "sha256": "c71b07df622a21a825977f9c98147d7d62217ec1f3ea29c6ce0d4cc41f999a31",
    "first_key": "گری تروزدیل",
    "last_key": "황지아"
   },
@@ -6054,5 +6054,5 @@
    }
   }
  },
- "total_size": 481651204
+ "total_size": 481639759
 }
