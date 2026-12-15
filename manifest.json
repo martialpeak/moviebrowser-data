@@ -1,12 +1,12 @@
 {
  "schema": 3,
- "version": "9420f04f38efd26a",
- "generated_at": "2026-12-14T19:05:14.005298+00:00",
+ "version": "123d000a1e771951",
+ "generated_at": "2026-12-15T16:11:43.623209+00:00",
  "counts": {
   "movies": 4492,
   "actors": 25062,
   "movies_with_poster": 4488,
-  "actors_with_photo": 22022
+  "actors_with_photo": 22002
  },
  "data_files": [
   {
@@ -84,9 +84,9 @@
   {
    "path": "data/movies-08.json",
    "records": 492,
-   "size": 1037882,
-   "gzip_size": 237127,
-   "sha256": "da1efb96ba73ff5c19d9274c2718d80b3dcef87cf246807b276e55f3efb51cb9",
+   "size": 1037117,
+   "gzip_size": 237072,
+   "sha256": "8ddff3f5e1907b00eb1dd95b6c33d71a73d31fa6e52d4b517bdbdd18b88abfd3",
    "first_key": 4195,
    "last_key": 4690
   },
@@ -156,54 +156,54 @@
   {
    "path": "data/actors-07.json",
    "records": 2000,
-   "size": 2469855,
-   "gzip_size": 497361,
-   "sha256": "db711b9143c8d821091c64a833d9be7e1b01696f8702780104080e7d353aeb21",
+   "size": 2469533,
+   "gzip_size": 497306,
+   "sha256": "0a9c49b7610f7811ad0cf71e80fdc19cb198ae97b199e0164ba4c5725a5c04fd",
    "first_key": "wang anyu",
    "last_key": "اوته فون مونچو-پول"
   },
   {
    "path": "data/actors-08.json",
    "records": 2000,
-   "size": 2704922,
-   "gzip_size": 544323,
-   "sha256": "48262efdfe4bf5d7b1ded92fa91567db1bf1c043bfb876cd98c0877a9a45b1ef",
+   "size": 2704814,
+   "gzip_size": 544281,
+   "sha256": "840fdd71a05f648a9baf248a9d3228dfc2b14c592b47bde914842fa1b2587151",
    "first_key": "اوتو آبه",
    "last_key": "جیلیان دیون"
   },
   {
    "path": "data/actors-09.json",
    "records": 2000,
-   "size": 2667792,
-   "gzip_size": 539639,
-   "sha256": "f44810e4f57f9afdb02dfa6cd9a92f9b55c5cb44f59753b4649e1e46a7cc7fe5",
+   "size": 2667739,
+   "gzip_size": 539620,
+   "sha256": "13960fda1cf99ac2c7593bfb82af973fb870325adef72a243c15dca6deeda8b1",
    "first_key": "جیلیان زینسر",
    "last_key": "شک سو"
   },
   {
    "path": "data/actors-10.json",
    "records": 2000,
-   "size": 2563356,
-   "gzip_size": 513452,
-   "sha256": "88a3de7e79d4a4bec87b918f83a7ad08261c8510ba2e8a3efef08d2645ffc9d5",
+   "size": 2563256,
+   "gzip_size": 513448,
+   "sha256": "bd01aefd29dcf5c65002bf5f87c007a854b3a18c330b9ce1f1f9fa9bae5482ee",
    "first_key": "شکیب شجره",
    "last_key": "هامبرلی گونزالس"
   },
   {
    "path": "data/actors-11.json",
    "records": 2000,
-   "size": 2676901,
-   "gzip_size": 537179,
-   "sha256": "3c93f15d15104dc6c8b695f062f285bf275037ae64615f792a12aec5d6d45448",
+   "size": 2676850,
+   "gzip_size": 537163,
+   "sha256": "556e708c794d77d00876f864c21e8e08873a864c0030ce07d5bc825fedadeeae",
    "first_key": "هاموری ایلدیکو",
    "last_key": "گری بوزی"
   },
   {
    "path": "data/actors-12.json",
    "records": 1062,
-   "size": 1210519,
-   "gzip_size": 245019,
-   "sha256": "c71b07df622a21a825977f9c98147d7d62217ec1f3ea29c6ce0d4cc41f999a31",
+   "size": 1210197,
+   "gzip_size": 245002,
+   "sha256": "15bd7017a534efe2f0338b4685a75a4b45c69e378f9f55c4bca6dff9600e9992",
    "first_key": "گری تروزدیل",
    "last_key": "황지아"
   },
@@ -3762,9 +3762,9 @@
     {
      "idx": 0,
      "path": "images/actors185-00.zip",
-     "count": 3575,
-     "size": 21843260,
-     "sha256": "1321b05001168841e3a3d806f603c748dfdbb0214370c1e92f8f1bf4cd8d0396"
+     "count": 3574,
+     "size": 21837100,
+     "sha256": "c1c0f6e01755a08c3d692c2d1d67a2fb9cd315f0cda685a98f5e4bbe3b3fb850"
     },
     {
      "idx": 1,
@@ -5001,9 +5001,9 @@
     {
      "idx": 177,
      "path": "images/actors185-177.zip",
-     "count": 83,
-     "size": 440122,
-     "sha256": "0810565ae9dfa1f8b0e055355f59aa766c45fe963b0efe6b9b638729731d8575"
+     "count": 84,
+     "size": 446282,
+     "sha256": "7824ee120d9586bb9d64d08e30066820698e38c6cb14369e5c3aea70db8496d1"
     },
     {
      "idx": 178,
@@ -5939,7 +5939,6 @@
     "wan_hanafi_su_4210670.webp": 138,
     "diego_ruiz_2926981.webp": 109,
     "blagoj_veselinov_4491150.webp": 53,
-    "__10297.webp": 0,
     "liam_neeson_0000553.webp": 13,
     "eriq_la_salle_0005113.webp": 21,
     "edward_norton_0001570.webp": 19,
@@ -6054,5 +6053,5 @@
    }
   }
  },
- "total_size": 481639759
+ "total_size": 481638038
 }
