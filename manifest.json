@@ -1,12 +1,12 @@
 {
  "schema": 3,
- "version": "123d000a1e771951",
- "generated_at": "2026-12-15T16:11:43.623209+00:00",
+ "version": "92550ad31f875776",
+ "generated_at": "2026-12-15T17:20:59.768124+00:00",
  "counts": {
   "movies": 4492,
   "actors": 25062,
-  "movies_with_poster": 4488,
-  "actors_with_photo": 22002
+  "movies_with_poster": 4491,
+  "actors_with_photo": 22018
  },
  "data_files": [
   {
@@ -21,27 +21,27 @@
   {
    "path": "data/movies-01.json",
    "records": 500,
-   "size": 1787700,
-   "gzip_size": 470110,
-   "sha256": "739a9ec8a338ce6752b269de73e497cb87aea09d8fa8818b73313602277772ef",
+   "size": 1787805,
+   "gzip_size": 470143,
+   "sha256": "dd09f067141fa8c2461ee3b1fbc1d42c523e8de53e6723a139b926146563f618",
    "first_key": 686,
    "last_key": 1186
   },
   {
    "path": "data/movies-02.json",
    "records": 500,
-   "size": 1731614,
-   "gzip_size": 482460,
-   "sha256": "d34af91755b656eda01b8021baf30b4e8c98b969a76563aa40f80a093430f441",
+   "size": 1731967,
+   "gzip_size": 482564,
+   "sha256": "2c0527162f64e664c529cb673b159d57ecc6bcda0334ea02189b204de8aee07c",
    "first_key": 1187,
    "last_key": 1691
   },
   {
    "path": "data/movies-03.json",
    "records": 500,
-   "size": 1574656,
-   "gzip_size": 423734,
-   "sha256": "17525735a3606911159d581e64cc23403d5613460f1c1773fff90b70e242da7a",
+   "size": 1574787,
+   "gzip_size": 423770,
+   "sha256": "db0cb53b6233025150ce22128d4df450d3099e3f7b990169065f469b0f3919f4",
    "first_key": 1692,
    "last_key": 2194
   },
@@ -66,9 +66,9 @@
   {
    "path": "data/movies-06.json",
    "records": 500,
-   "size": 1373633,
-   "gzip_size": 313114,
-   "sha256": "57015ab97c39fb52571f289567980ff4f1f93a71d18d9def6a49add5b7ca4dc2",
+   "size": 1373686,
+   "gzip_size": 313122,
+   "sha256": "6a0567c3015cecf7a6278e545044e1f1f31b9fe1cf65d474040e209de0ad7a5b",
    "first_key": 3195,
    "last_key": 3694
   },
@@ -84,9 +84,9 @@
   {
    "path": "data/movies-08.json",
    "records": 492,
-   "size": 1037117,
-   "gzip_size": 237072,
-   "sha256": "8ddff3f5e1907b00eb1dd95b6c33d71a73d31fa6e52d4b517bdbdd18b88abfd3",
+   "size": 1038316,
+   "gzip_size": 237394,
+   "sha256": "f4855d83cd626899c2135c24a51644545aff080746f2ebfdddc3977e48bb251d",
    "first_key": 4195,
    "last_key": 4690
   },
@@ -156,54 +156,54 @@
   {
    "path": "data/actors-07.json",
    "records": 2000,
-   "size": 2469533,
-   "gzip_size": 497306,
-   "sha256": "0a9c49b7610f7811ad0cf71e80fdc19cb198ae97b199e0164ba4c5725a5c04fd",
+   "size": 2469823,
+   "gzip_size": 497418,
+   "sha256": "b2145ffd511446d69b9eac0121c58e82c7de27b73bb5973f6aaee27c396a1351",
    "first_key": "wang anyu",
    "last_key": "اوته فون مونچو-پول"
   },
   {
    "path": "data/actors-08.json",
    "records": 2000,
-   "size": 2704814,
-   "gzip_size": 544281,
-   "sha256": "840fdd71a05f648a9baf248a9d3228dfc2b14c592b47bde914842fa1b2587151",
+   "size": 2704968,
+   "gzip_size": 544342,
+   "sha256": "31c8d4b34a88f1341c6a66177161597b626e7857a1e5d0b76869e92ded8cbe16",
    "first_key": "اوتو آبه",
    "last_key": "جیلیان دیون"
   },
   {
    "path": "data/actors-09.json",
    "records": 2000,
-   "size": 2667739,
-   "gzip_size": 539620,
-   "sha256": "13960fda1cf99ac2c7593bfb82af973fb870325adef72a243c15dca6deeda8b1",
+   "size": 2667834,
+   "gzip_size": 539667,
+   "sha256": "154dab9974e359717845250de7b3038506930b1be4b34fa2c7c30a2418183b12",
    "first_key": "جیلیان زینسر",
    "last_key": "شک سو"
   },
   {
    "path": "data/actors-10.json",
    "records": 2000,
-   "size": 2563256,
-   "gzip_size": 513448,
-   "sha256": "bd01aefd29dcf5c65002bf5f87c007a854b3a18c330b9ce1f1f9fa9bae5482ee",
+   "size": 2563395,
+   "gzip_size": 513480,
+   "sha256": "d30f9acc48232648cf1802db78e503ce7eba9bd13a48a842da03c9e94bffc9cf",
    "first_key": "شکیب شجره",
    "last_key": "هامبرلی گونزالس"
   },
   {
    "path": "data/actors-11.json",
    "records": 2000,
-   "size": 2676850,
-   "gzip_size": 537163,
-   "sha256": "556e708c794d77d00876f864c21e8e08873a864c0030ce07d5bc825fedadeeae",
+   "size": 2676915,
+   "gzip_size": 537223,
+   "sha256": "e1a0894bec322e6cc48facb2bf449779178e30a94f3447b5736315d47c3ea044",
    "first_key": "هاموری ایلدیکو",
    "last_key": "گری بوزی"
   },
   {
    "path": "data/actors-12.json",
    "records": 1062,
-   "size": 1210197,
-   "gzip_size": 245002,
-   "sha256": "15bd7017a534efe2f0338b4685a75a4b45c69e378f9f55c4bca6dff9600e9992",
+   "size": 1210753,
+   "gzip_size": 245199,
+   "sha256": "9b06e2a51fcd65370fa5dd84cfad2f0aa222420513ac91725850a9e0095b3a93",
    "first_key": "گری تروزدیل",
    "last_key": "황지아"
   },
@@ -220,8 +220,8 @@
    "width": 342,
    "format": "webp-q75",
    "shard_count": 251,
-   "files": 4488,
-   "total_size": 114259210,
+   "files": 4491,
+   "total_size": 114326652,
    "shards": [
     {
      "idx": 10,
@@ -1423,9 +1423,9 @@
     {
      "idx": 181,
      "path": "images/posters342-181.zip",
-     "count": 17,
-     "size": 537948,
-     "sha256": "8f81d0bc2d038d26ca2edc10f1b1da09d2cedf72dd6e72393e23c5541ca22c45"
+     "count": 18,
+     "size": 579300,
+     "sha256": "1be3d1e6b3f0e44e1c877d81a7e09c7bf97ab0d0bf77249f23391284b9d90fdd"
     },
     {
      "idx": 182,
@@ -1969,9 +1969,9 @@
     {
      "idx": 259,
      "path": "images/posters342-259.zip",
-     "count": 16,
-     "size": 332802,
-     "sha256": "0b0a62db02c845aa9c846b2853e5f64486784711001ab8e71cfc1721aeff5f65"
+     "count": 18,
+     "size": 358892,
+     "sha256": "1cde755c5d3caf5a08affcd9a5012178aa93e3e86efef47b9301c98f9b75513b"
     },
     {
      "idx": 260,
@@ -1988,8 +1988,8 @@
    "width": 500,
    "format": "webp-q75",
    "shard_count": 251,
-   "files": 4488,
-   "total_size": 209310674,
+   "files": 4491,
+   "total_size": 209415272,
    "shards": [
     {
      "idx": 10,
@@ -3191,9 +3191,9 @@
     {
      "idx": 181,
      "path": "images/posters500-181.zip",
-     "count": 17,
-     "size": 911524,
-     "sha256": "a59ca984a08d950daf7c7632126d1f705785bedadca2b5d2f28eb566b6e9bd2d"
+     "count": 18,
+     "size": 978208,
+     "sha256": "c2311db717874ab235068e2681d08c042f351e119f08f759b755bf0712a859ca"
     },
     {
      "idx": 182,
@@ -3737,9 +3737,9 @@
     {
      "idx": 259,
      "path": "images/posters500-259.zip",
-     "count": 16,
-     "size": 656498,
-     "sha256": "842171be25721754a4695ccc32b2fb8006aa6d0e8d0eb3671b86872fefab7fd2"
+     "count": 18,
+     "size": 694412,
+     "sha256": "485359e52ffb869c0468022754ba5647dace3a9e7a73611996bd6577b3534593"
     },
     {
      "idx": 260,
@@ -3756,8 +3756,8 @@
    "width": 185,
    "format": "webp-q75",
    "shard_count": 256,
-   "files": 21727,
-   "total_size": 118894080,
+   "files": 21743,
+   "total_size": 119002042,
    "shards": [
     {
      "idx": 0,
@@ -3769,16 +3769,16 @@
     {
      "idx": 1,
      "path": "images/actors185-01.zip",
-     "count": 85,
-     "size": 448186,
-     "sha256": "0ed6bc80b4cd09a9bc1f4266da5850ae029a108b5f5907962559eb8d96ea9ea9"
+     "count": 87,
+     "size": 458054,
+     "sha256": "d05eb4ed52708850932a6f3be67dfbf194b6ccf9247dcdf7df103de721e6d9bc"
     },
     {
      "idx": 2,
      "path": "images/actors185-02.zip",
-     "count": 64,
-     "size": 345450,
-     "sha256": "786f6114a6c0a527ba2b45cc82f75fbea06d7c15292dd680a0164ac80355e471"
+     "count": 65,
+     "size": 350904,
+     "sha256": "baf51ee1daee1ac2e34aaec13de9eebed7ecce66c320b90643b5bc80c18cac94"
     },
     {
      "idx": 3,
@@ -3909,9 +3909,9 @@
     {
      "idx": 21,
      "path": "images/actors185-21.zip",
-     "count": 69,
-     "size": 398530,
-     "sha256": "dd331046652be7315e7ad038ba0d9687630d8a6cf7a810ec7c47c105156306a5"
+     "count": 70,
+     "size": 406020,
+     "sha256": "2ffe3adb1bf14e3a9c0b0cc450869d5f51144e78dc9c3004dc2ce3fdceb64e1c"
     },
     {
      "idx": 22,
@@ -4049,9 +4049,9 @@
     {
      "idx": 41,
      "path": "images/actors185-41.zip",
-     "count": 77,
-     "size": 415628,
-     "sha256": "b4d7ed10793c3334cb246ab1a4f18235f12e3144b90e305ca351ad7a4c20e720"
+     "count": 78,
+     "size": 425950,
+     "sha256": "5df4015bc64e4681357cd484f1b4eb79279361de78f3754b045e1331d4f48a10"
     },
     {
      "idx": 42,
@@ -4147,9 +4147,9 @@
     {
      "idx": 55,
      "path": "images/actors185-55.zip",
-     "count": 90,
-     "size": 477178,
-     "sha256": "291a9fde283b68ae09d3c2445836ad8f88e5e84ad6929f2d1412374f192ca1f3"
+     "count": 91,
+     "size": 482194,
+     "sha256": "cc579651bd37715bd1d4a13d76ffa08997db5a951b7a04d3fc2052dcc30ec301"
     },
     {
      "idx": 56,
@@ -4546,9 +4546,9 @@
     {
      "idx": 112,
      "path": "images/actors185-112.zip",
-     "count": 62,
-     "size": 360176,
-     "sha256": "be647ad964da1645def42d739719e86bff61688c87bb95a27fa89e5dcba4a034"
+     "count": 63,
+     "size": 365158,
+     "sha256": "0b97009cf8dfa48e59e3a282d0be46d3f57db537c928f0e2b5bf44f41829de01"
     },
     {
      "idx": 113,
@@ -4791,9 +4791,9 @@
     {
      "idx": 147,
      "path": "images/actors185-147.zip",
-     "count": 76,
-     "size": 401384,
-     "sha256": "0abc4c72a5675b8673b1c5caeecf2d6b7f4bfdb7c18afac4cb99cc4811fc0c07"
+     "count": 77,
+     "size": 407246,
+     "sha256": "4f6ce842ab95bef9df6220a87abc49167bee623505fbd0ac50e86b3298bac624"
     },
     {
      "idx": 148,
@@ -5001,9 +5001,9 @@
     {
      "idx": 177,
      "path": "images/actors185-177.zip",
-     "count": 84,
-     "size": 446282,
-     "sha256": "7824ee120d9586bb9d64d08e30066820698e38c6cb14369e5c3aea70db8496d1"
+     "count": 85,
+     "size": 451398,
+     "sha256": "4e4358f51ddecef72f573458d9a50671cf9043972142ca9452f1ed6db7b2ccdd"
     },
     {
      "idx": 178,
@@ -5141,9 +5141,9 @@
     {
      "idx": 197,
      "path": "images/actors185-197.zip",
-     "count": 79,
-     "size": 418154,
-     "sha256": "fafcd65d3aadc7155fd7c3751db47405fb18ae0109b682251e0bc70c56095c86"
+     "count": 80,
+     "size": 430370,
+     "sha256": "e64e4fd0a84674929d12c28b95c2f9dedebe9935d348656f5182bca6c220e14b"
     },
     {
      "idx": 198,
@@ -5547,9 +5547,9 @@
     {
      "idx": 255,
      "path": "images/actors185-255.zip",
-     "count": 436,
-     "size": 2217818,
-     "sha256": "818516854c057b961f5794104487dc4ca1dac609b3eeb816ad38e33cb943cf75"
+     "count": 442,
+     "size": 2259454,
+     "sha256": "ddbf9aedf27905b6fba2c246642de675c87a8dbfa5e5985c30304ad9cc94283c"
     }
    ],
    "shard_rule": "bisect_right(boundaries, actor_name)",
@@ -6053,5 +6053,5 @@
    }
   }
  },
- "total_size": 481638038
+ "total_size": 481921180
 }
