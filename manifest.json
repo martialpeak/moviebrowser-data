@@ -1,29 +1,29 @@
 {
  "schema": 3,
- "version": "57b1cc608bd83a6e",
- "generated_at": "2026-12-21T07:38:55.542640+00:00",
+ "version": "3c6fc9db29da8130",
+ "generated_at": "2026-12-21T08:32:35.185999+00:00",
  "counts": {
-  "movies": 4521,
+  "movies": 4581,
   "actors": 25062,
-  "movies_with_poster": 4521,
+  "movies_with_poster": 4581,
   "actors_with_photo": 21763
  },
  "data_files": [
   {
    "path": "data/movies-00.json",
    "records": 500,
-   "size": 1623498,
-   "gzip_size": 387517,
-   "sha256": "7457106d32b23a9376f6a41ad2f0a8c6bcf71e53f270e9f83c3756bbe5089a2c",
+   "size": 1622279,
+   "gzip_size": 387372,
+   "sha256": "2071532a2c23bbb68fb9f29469ff5feea402f21d88ebfd2935751bc31b1cd0be",
    "first_key": 182,
    "last_key": 685
   },
   {
    "path": "data/movies-01.json",
    "records": 500,
-   "size": 1785899,
-   "gzip_size": 469960,
-   "sha256": "97230b2ce612787ea69b922fb54fd18de60a437e27d4097a5fbe5d2d229923b6",
+   "size": 1784777,
+   "gzip_size": 469615,
+   "sha256": "b44d21f7c8fae833089d0b36a424bd59de0fcf06be0a23d23921f344aa36a7fe",
    "first_key": 686,
    "last_key": 1186
   },
@@ -40,17 +40,17 @@
    "path": "data/movies-03.json",
    "records": 500,
    "size": 1558375,
-   "gzip_size": 419892,
-   "sha256": "34eecb3d31e6f684fb8d9cc54357ad66b44c2b9fdd60bbf713e7c868310ba6bd",
+   "gzip_size": 419899,
+   "sha256": "b660324c183ca636c80b4c0ab0fc5e44b7763df9f7a17ab7148c1873e7a189a3",
    "first_key": 1692,
    "last_key": 2194
   },
   {
    "path": "data/movies-04.json",
    "records": 500,
-   "size": 1090899,
-   "gzip_size": 259698,
-   "sha256": "5b3ede82fcdab39bee1b539ab2d62c712af20672f4cea9524b3d8aa9843e7343",
+   "size": 1089977,
+   "gzip_size": 259648,
+   "sha256": "f830319951765c79f2ab8811f07fbd64948ca68e881e68824572ab52a766f5bb",
    "first_key": 2195,
    "last_key": 2694
   },
@@ -58,8 +58,8 @@
    "path": "data/movies-05.json",
    "records": 500,
    "size": 1123439,
-   "gzip_size": 240494,
-   "sha256": "e3cd345ac2e90ed3b5f239c936a8a4621acf1681bc3589f688cc9532644c603a",
+   "gzip_size": 240486,
+   "sha256": "880a7faa3df9faa75450825f9d11626bfdaccc7b4895e57a1735942d381f2ba0",
    "first_key": 2695,
    "last_key": 3194
   },
@@ -76,28 +76,28 @@
    "path": "data/movies-07.json",
    "records": 500,
    "size": 1364581,
-   "gzip_size": 329778,
-   "sha256": "7bf615b532434febee041c2180a308dbb419d5e4b8eb9c80715b6b6222c069b3",
+   "gzip_size": 329780,
+   "sha256": "303d2c458ccc574a90688acbf888db0592b49f1364d57f668f8c8c8e0877264b",
    "first_key": 3695,
    "last_key": 4194
   },
   {
    "path": "data/movies-08.json",
    "records": 500,
-   "size": 1037559,
-   "gzip_size": 237409,
-   "sha256": "025213b449eb4cf179ebdd4237722d8757fd69da0be929249b35dae932a27556",
+   "size": 1036675,
+   "gzip_size": 237162,
+   "sha256": "f5cfbc824ac9472bde449e90620e0485f0943173a0ee9de617671317b4ae4a20",
    "first_key": 4195,
    "last_key": 4701
   },
   {
    "path": "data/movies-09.json",
-   "records": 21,
-   "size": 17984,
-   "gzip_size": 5244,
-   "sha256": "694dde191ed7d76706b07f8857ea185ddcffda88f42445fbde59ee5dc978c475",
+   "records": 81,
+   "size": 73209,
+   "gzip_size": 19391,
+   "sha256": "1798f6ffc9fe8a954c9132dee10f2a0d73cf5cba21b201eb60f7744bca341c07",
    "first_key": 4702,
-   "last_key": 4722
+   "last_key": 4782
   },
   {
    "path": "data/actors-00.json",
@@ -218,19 +218,19 @@
   },
   {
    "path": "data/genres.json",
-   "records": 76,
-   "size": 3137,
-   "gzip_size": 881,
-   "sha256": "88579c713ffd056dcd0156c1e3a874fbbffdb93fb1d76a653940c854ac132042"
+   "records": 119,
+   "size": 6033,
+   "gzip_size": 1146,
+   "sha256": "68462de6db0b19ea44caa46974ab281c86e7f054c6faa5aea1a299dcd94f224e"
   }
  ],
  "image_sets": {
   "posters342": {
    "width": 342,
    "format": "webp-q75",
-   "shard_count": 253,
-   "files": 4521,
-   "total_size": 115102068,
+   "shard_count": 256,
+   "files": 4581,
+   "total_size": 116474236,
    "shards": [
     {
      "idx": 10,
@@ -278,8 +278,8 @@
      "idx": 16,
      "path": "images/posters342-16.zip",
      "count": 18,
-     "size": 588450,
-     "sha256": "c5ba59a17a72ad08c5a2e113c81d3830b58705d52d7ceb834cd5d7bcb5e842b5"
+     "size": 583496,
+     "sha256": "92b20dbb4d822c6e282f1265c19dcddf1dabb6d6bad02641e83565e5e984f6fd"
     },
     {
      "idx": 17,
@@ -460,8 +460,8 @@
      "idx": 42,
      "path": "images/posters342-42.zip",
      "count": 18,
-     "size": 554934,
-     "sha256": "ac396e01474eb3e9ed62f6efd5b7058e8e7651824fe06d1f654e7342f161bcab"
+     "size": 541634,
+     "sha256": "3b102644d19977201cbf1e7f480d22fdae3b2747ed9df915fb3954edc7e63276"
     },
     {
      "idx": 43,
@@ -1181,8 +1181,8 @@
      "idx": 145,
      "path": "images/posters342-145.zip",
      "count": 18,
-     "size": 582386,
-     "sha256": "53428b553f7fa5b4567a4922ff8870ba190e1859ef8e666c5c8da026a2cbcf32"
+     "size": 582384,
+     "sha256": "92de9cc4937e16d8409aec2b21844ddfda8ec7ebfb6a3e12b7ddd0009ab6885c"
     },
     {
      "idx": 146,
@@ -1999,9 +1999,30 @@
     {
      "idx": 262,
      "path": "images/posters342-262.zip",
-     "count": 7,
-     "size": 162160,
-     "sha256": "aa500a0f432fcb1be65edbcb7685e39187a780f2c38e14844e304167eef81f16"
+     "count": 18,
+     "size": 405134,
+     "sha256": "0a876526a05b4127df45b850c66431820e61d02a48bff766e1b3ba93e87eda9d"
+    },
+    {
+     "idx": 263,
+     "path": "images/posters342-263.zip",
+     "count": 18,
+     "size": 427214,
+     "sha256": "8db2a99315bc4c28e2e85544466ecd1f1cc36f6c52c6247fa8ea63a94c3d28df"
+    },
+    {
+     "idx": 264,
+     "path": "images/posters342-264.zip",
+     "count": 18,
+     "size": 373024,
+     "sha256": "75c34793da74a00222b953bef0e8c2c8e7175042a5fc82765019251fcb6ff131"
+    },
+    {
+     "idx": 265,
+     "path": "images/posters342-265.zip",
+     "count": 13,
+     "size": 347212,
+     "sha256": "e1560ac14caf94ca471d0d05ca0044f1877b4b2695189bdf54954a0a3d07c57a"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -2010,9 +2031,9 @@
   "posters500": {
    "width": 500,
    "format": "webp-q75",
-   "shard_count": 253,
-   "files": 4521,
-   "total_size": 210769590,
+   "shard_count": 256,
+   "files": 4581,
+   "total_size": 213259624,
    "shards": [
     {
      "idx": 10,
@@ -2060,8 +2081,8 @@
      "idx": 16,
      "path": "images/posters500-16.zip",
      "count": 18,
-     "size": 1138832,
-     "sha256": "64d78d6f784611443c8d464146e443d554e7e7550a0c26bea3bd325bf24ddd40"
+     "size": 1127394,
+     "sha256": "5f4ad7217a8aec95ffaa9426a841e43fa1361c3ee288d93389c6878b5f53040f"
     },
     {
      "idx": 17,
@@ -2242,8 +2263,8 @@
      "idx": 42,
      "path": "images/posters500-42.zip",
      "count": 18,
-     "size": 1049816,
-     "sha256": "101b5dfb204c7f3fb64750e76d88e6ba421bc1b4b33e945cae8bb80b0fe4097b"
+     "size": 1023416,
+     "sha256": "77c0fca5c9de7260708006f143da4b2fbbca7249ffde3181de6e3d8abb711ef1"
     },
     {
      "idx": 43,
@@ -2963,8 +2984,8 @@
      "idx": 145,
      "path": "images/posters500-145.zip",
      "count": 18,
-     "size": 1071602,
-     "sha256": "1f430e7e41263009ee12d967dd8482ebb4d88709bd01bea439bddffc3a9a8f70"
+     "size": 1071600,
+     "sha256": "626a5fdd5676bca5591912c2a4546e0e69dc21386d36a388102eb0b770ede7e1"
     },
     {
      "idx": 146,
@@ -3781,9 +3802,30 @@
     {
      "idx": 262,
      "path": "images/posters500-262.zip",
-     "count": 7,
-     "size": 310122,
-     "sha256": "80b5c2c192b3e905d5f7f4d995ab2d517133c66c9cdde56e9e7bba8eec261e75"
+     "count": 18,
+     "size": 766612,
+     "sha256": "ce6696944c7a0f72fa40e33479de6cedd00a1b34dae85d0a5371b3a34b6c2aa2"
+    },
+    {
+     "idx": 263,
+     "path": "images/posters500-263.zip",
+     "count": 18,
+     "size": 772400,
+     "sha256": "7e5cf0695bb15ce52270707b8bc4d5e3167d0fa9ae490f718a8c3dd9f937e9ec"
+    },
+    {
+     "idx": 264,
+     "path": "images/posters500-264.zip",
+     "count": 18,
+     "size": 676640,
+     "sha256": "89185eb4081a013ca20aa07e286f6336d8cc1f1e573326b2fad206c662afedfc"
+    },
+    {
+     "idx": 265,
+     "path": "images/posters500-265.zip",
+     "count": 13,
+     "size": 622344,
+     "sha256": "8b80290a2558ef03697427e53e47bf1d0bd17b4a2a82d2dc6d1190239d9216a6"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -5853,5 +5895,5 @@
    }
   }
  },
- "total_size": 483996345
+ "total_size": 487912521
 }
