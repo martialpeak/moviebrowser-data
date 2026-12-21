@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "version": "f36baaa3dc29ae88",
- "generated_at": "2026-12-21T05:40:31.794935+00:00",
+ "version": "e89e2a9d612147ec",
+ "generated_at": "2026-12-21T07:24:18.870215+00:00",
  "counts": {
   "movies": 4521,
   "actors": 25062,
-  "movies_with_poster": 4507,
+  "movies_with_poster": 4521,
   "actors_with_photo": 21763
  },
  "data_files": [
@@ -39,18 +39,18 @@
   {
    "path": "data/movies-03.json",
    "records": 500,
-   "size": 1558059,
-   "gzip_size": 419798,
-   "sha256": "7f25be6f9cea81444811ecc2330b4a21cf843a4100c0794f0f21894f662bf280",
+   "size": 1558377,
+   "gzip_size": 419890,
+   "sha256": "f1e9790b633f91eef86f3ae3be986f00d7b325c761ae09937d27c3b365561e0f",
    "first_key": 1692,
    "last_key": 2194
   },
   {
    "path": "data/movies-04.json",
    "records": 500,
-   "size": 1090473,
-   "gzip_size": 259566,
-   "sha256": "953661a16663baa19e557fe23e3cffb3f8aba88d7edd3ab738af481769bc3172",
+   "size": 1090897,
+   "gzip_size": 259698,
+   "sha256": "8fa36049107036bdb33929206aa8e8f8ede58f6cf69c71cd1c672f9a02039ab4",
    "first_key": 2195,
    "last_key": 2694
   },
@@ -229,8 +229,8 @@
    "width": 342,
    "format": "webp-q75",
    "shard_count": 253,
-   "files": 4507,
-   "total_size": 114715280,
+   "files": 4521,
+   "total_size": 115102068,
    "shards": [
     {
      "idx": 10,
@@ -949,9 +949,9 @@
     {
      "idx": 112,
      "path": "images/posters342-112.zip",
-     "count": 17,
-     "size": 433704,
-     "sha256": "220398b8b24ff901947bd574165759c9f5632c2998ead654e0f1b3d47433cfb5"
+     "count": 18,
+     "size": 457794,
+     "sha256": "ede905142d4a5707265e7faf4d9bf6c3e0e19f526ffbec453dd73bb6d06e14c4"
     },
     {
      "idx": 113,
@@ -963,9 +963,9 @@
     {
      "idx": 114,
      "path": "images/posters342-114.zip",
-     "count": 17,
-     "size": 412126,
-     "sha256": "16cff5099ee4dc9e49010d56aaf4508cd183ebad976d96442106a41c6823d25a"
+     "count": 18,
+     "size": 426890,
+     "sha256": "80a81255c109c203f528a250d3d10d756f44e37c3490daf5f64a6c0193a96a86"
     },
     {
      "idx": 115,
@@ -991,23 +991,23 @@
     {
      "idx": 118,
      "path": "images/posters342-118.zip",
-     "count": 16,
-     "size": 406958,
-     "sha256": "a2c409a7f27c16c29ea50c134a8aa91ce886e9d6f85adbd9116b0f65a13849b5"
+     "count": 18,
+     "size": 450012,
+     "sha256": "6d5afac3dddef9bf4d1aa285447a947587f7587c0ad208c7e3dc104f8c2daca5"
     },
     {
      "idx": 119,
      "path": "images/posters342-119.zip",
-     "count": 17,
-     "size": 425204,
-     "sha256": "714ff0987ec07b949ff8d8f858da846e189a76b29638ad041e57ef8e05860d9a"
+     "count": 18,
+     "size": 457874,
+     "sha256": "25d369f91c8a9e566f53ce27659488b57c39157c1ab56b49bc20311b9bb4b40a"
     },
     {
      "idx": 120,
      "path": "images/posters342-120.zip",
-     "count": 17,
-     "size": 387668,
-     "sha256": "5077f71d9f12efe84de9243eba7c6619378c805379b01ac303a2c6a8acb5f14f"
+     "count": 18,
+     "size": 425652,
+     "sha256": "3fafe8c0c58a46b37663edf7b360a7a475ea93b309b8d685144ef6c6db208b3f"
     },
     {
      "idx": 121,
@@ -1026,9 +1026,9 @@
     {
      "idx": 123,
      "path": "images/posters342-123.zip",
-     "count": 16,
-     "size": 360336,
-     "sha256": "aa6e6a20fc89c966428e74f8a5f9fb3d746c0fb30d739f52472c98ee7d71bd87"
+     "count": 18,
+     "size": 430944,
+     "sha256": "cb8c7467f0d6163c67dde8f81a350bc4b3128bb581a456336a1e99be923bbb7f"
     },
     {
      "idx": 124,
@@ -1054,16 +1054,16 @@
     {
      "idx": 127,
      "path": "images/posters342-127.zip",
-     "count": 16,
-     "size": 407104,
-     "sha256": "f54a57d044ee84a8a8954d40162499bf8a4ffedd5df32e30d4a4a641d0df69c2"
+     "count": 18,
+     "size": 475588,
+     "sha256": "d4b1fa731fe5db82a8a64c35a461fe19e5a80e2fe0b721085d021a711afacbc8"
     },
     {
      "idx": 128,
      "path": "images/posters342-128.zip",
-     "count": 17,
-     "size": 412502,
-     "sha256": "e66bade27a4d5e2ce85466b507a1155924990d24c319eef6c86bfbca6c936a22"
+     "count": 18,
+     "size": 431586,
+     "sha256": "48a7b127638366cf7b347bfef263531af099e471e73a7f7469ac96242d179e35"
     },
     {
      "idx": 129,
@@ -1075,16 +1075,16 @@
     {
      "idx": 130,
      "path": "images/posters342-130.zip",
-     "count": 17,
-     "size": 356068,
-     "sha256": "82d1b5bfabe49e5a4a058f87cf62a12acfc464c46190ed26a2c9378e2242a81f"
+     "count": 18,
+     "size": 376364,
+     "sha256": "9e8bb1d7958d62d65d15fcb0524065c78c1e6ffc6569e619eebe214ca9688472"
     },
     {
      "idx": 131,
      "path": "images/posters342-131.zip",
-     "count": 17,
-     "size": 384932,
-     "sha256": "52d0630eb95d62fe0d547429135598c4779d45d8d18181aeccab75ecc3ad82dd"
+     "count": 18,
+     "size": 415760,
+     "sha256": "ade711d841c63b19e1e92466a591207b52fe9ecc9cca40895c251fcac1b794e9"
     },
     {
      "idx": 132,
@@ -1096,9 +1096,9 @@
     {
      "idx": 133,
      "path": "images/posters342-133.zip",
-     "count": 17,
-     "size": 427160,
-     "sha256": "39025fb911b386d1ad63459a1a24032a697c9cf57914e7336eebd6cf70b2233e"
+     "count": 18,
+     "size": 452086,
+     "sha256": "02932c7238a5b0ed24ddfa7ab00a42a1b6a9f9490738a87004f88204380276e2"
     },
     {
      "idx": 134,
@@ -2011,8 +2011,8 @@
    "width": 500,
    "format": "webp-q75",
    "shard_count": 253,
-   "files": 4507,
-   "total_size": 210113998,
+   "files": 4521,
+   "total_size": 210769590,
    "shards": [
     {
      "idx": 10,
@@ -2731,9 +2731,9 @@
     {
      "idx": 112,
      "path": "images/posters500-112.zip",
-     "count": 17,
-     "size": 813302,
-     "sha256": "7766663dcf5dee20904971e7200862bf728fc3d83bd036c412f9c7915d9ce45e"
+     "count": 18,
+     "size": 838560,
+     "sha256": "d6b066a5dfe96230e197c899c5d85e775a604215581c127c5f826e6ca26f71a4"
     },
     {
      "idx": 113,
@@ -2745,9 +2745,9 @@
     {
      "idx": 114,
      "path": "images/posters500-114.zip",
-     "count": 17,
-     "size": 770084,
-     "sha256": "9ff36cf12fa6bc0af699765794c9ca893e2765b7833449e2089ab3a481f431a9"
+     "count": 18,
+     "size": 795914,
+     "sha256": "1c0910a0937df6bdcdadc0243a47c38f2cbbb223be56a27ea135912105d590e4"
     },
     {
      "idx": 115,
@@ -2773,23 +2773,23 @@
     {
      "idx": 118,
      "path": "images/posters500-118.zip",
-     "count": 16,
-     "size": 780810,
-     "sha256": "c66a262a4e9c74fe85a1208cfeedcd70a08e52ea2a79b9fdff4e057002937917"
+     "count": 18,
+     "size": 856060,
+     "sha256": "8a5b3c47f18719f8c3ea9e64d9927775a19ede555c23717aa5c2c059887d7fa2"
     },
     {
      "idx": 119,
      "path": "images/posters500-119.zip",
-     "count": 17,
-     "size": 807684,
-     "sha256": "f1b37be38729446cb87dfb373d5a052d3f1a686a422b1eff14ab8576cce982ea"
+     "count": 18,
+     "size": 863806,
+     "sha256": "b7ce4104f35e86e0f6344c9fae5c915d5ad4ed7e3040fe550581e77a6ebdd751"
     },
     {
      "idx": 120,
      "path": "images/posters500-120.zip",
-     "count": 17,
-     "size": 737214,
-     "sha256": "4aa8fd33b086f4a0056a572e5c0d63f24a500b9b6a6d5f3c17249d91f3e3de0b"
+     "count": 18,
+     "size": 800474,
+     "sha256": "f3d33307fd3d5ef27cda61e2717f7ef89b86ee4f2c09e640a5ba3d84a2d28f73"
     },
     {
      "idx": 121,
@@ -2808,9 +2808,9 @@
     {
      "idx": 123,
      "path": "images/posters500-123.zip",
-     "count": 16,
-     "size": 682984,
-     "sha256": "49bf66f05f10bec306766f91f27c8ae894ebaeb8d13efab67ea698f6e01f68b5"
+     "count": 18,
+     "size": 822148,
+     "sha256": "ac84331e83b8ecca53ce5ef2559fd11a4147336dd09319a0b11f13a93c81315f"
     },
     {
      "idx": 124,
@@ -2836,16 +2836,16 @@
     {
      "idx": 127,
      "path": "images/posters500-127.zip",
-     "count": 16,
-     "size": 792732,
-     "sha256": "cb2e58c4f1137b9f1b911401109c84293756c19aa601e1d0f26b0adad78f21d9"
+     "count": 18,
+     "size": 889282,
+     "sha256": "7e2d68af94d9f18e82b6fcb2b199b3ca2cea935baefb1528e25728149004aa44"
     },
     {
      "idx": 128,
      "path": "images/posters500-128.zip",
-     "count": 17,
-     "size": 798660,
-     "sha256": "245930a4e58de6c7525241dd7422f78b21fc1a58a9e6168779d8e5662983fec7"
+     "count": 18,
+     "size": 835412,
+     "sha256": "6d879d032992f9298549c264c68c0b56a179986308383d93927ff88c26467308"
     },
     {
      "idx": 129,
@@ -2857,16 +2857,16 @@
     {
      "idx": 130,
      "path": "images/posters500-130.zip",
-     "count": 17,
-     "size": 665656,
-     "sha256": "af55963610fdffd3d2deff30bcc65dfea61f26faf53eaa6fdd987cb9692874f3"
+     "count": 18,
+     "size": 704168,
+     "sha256": "5bb7aa5e692815651ecfbc69481e2f276ceecd803477dc33eb04f1a048147dff"
     },
     {
      "idx": 131,
      "path": "images/posters500-131.zip",
-     "count": 17,
-     "size": 734468,
-     "sha256": "a0fff9d033fc28cad8d9c958fd32f884501c21f4609a2d27e541ed2542860abc"
+     "count": 18,
+     "size": 789962,
+     "sha256": "949b215e75b207456d97063589b21d18e4b6f11770553c1e387e7a9e8de8e588"
     },
     {
      "idx": 132,
@@ -2878,9 +2878,9 @@
     {
      "idx": 133,
      "path": "images/posters500-133.zip",
-     "count": 17,
-     "size": 837354,
-     "sha256": "8c7b15bc482f6cee47ccd471c87edb95eb0fefd5bf88e288cc94719a608dc7b9"
+     "count": 18,
+     "size": 880754,
+     "sha256": "b8a782509cfffdae23a1bb93ca060a829a97f74e6d03b3988bba7a2d7ab90214"
     },
     {
      "idx": 134,
@@ -5853,5 +5853,5 @@
    }
   }
  },
- "total_size": 482953223
+ "total_size": 483996345
 }
