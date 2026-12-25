@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "version": "d03416c76e99c2f2",
- "generated_at": "2026-12-25T14:40:59.741310+00:00",
+ "version": "8beb81f9e5f07598",
+ "generated_at": "2026-12-25T15:03:30.978033+00:00",
  "counts": {
-  "movies": 4583,
-  "actors": 25726,
-  "movies_with_poster": 4583,
+  "movies": 4585,
+  "actors": 25740,
+  "movies_with_poster": 4585,
   "actors_with_photo": 21330
  },
  "data_files": [
@@ -92,136 +92,136 @@
   },
   {
    "path": "data/movies-09.json",
-   "records": 83,
-   "size": 85508,
-   "gzip_size": 21948,
-   "sha256": "b9ab71dbd7335347f786356b73aa1354396b2a2f9d746e3c188a21a79586a62d",
+   "records": 85,
+   "size": 88079,
+   "gzip_size": 22635,
+   "sha256": "69e52f49ce6fa6e29f555de6ff048730a4fecbcc8e6f75cd641ef4dd9bd98bac",
    "first_key": 4702,
-   "last_key": 4784
+   "last_key": 4786
   },
   {
    "path": "data/actors-00.json",
    "records": 2000,
-   "size": 1673184,
-   "gzip_size": 336273,
-   "sha256": "93c34a60fd088ba548735570fbf26a8fa3477b686ce387dff3ef6a7429842688",
+   "size": 1672531,
+   "gzip_size": 336130,
+   "sha256": "4c274812fc9b13954368e2b9172d7603c0429b58a48fc8fc2a093ff264c69b49",
    "first_key": "'maina' m. poovitha",
-   "last_key": "beto kusyairy"
+   "last_key": "beto castillo"
   },
   {
    "path": "data/actors-01.json",
    "records": 2000,
-   "size": 1750011,
-   "gzip_size": 353439,
-   "sha256": "7d94a2052fd84da8afa9fcf91d266708ae83e6e1438979e5e2c396f88ae1b329",
-   "first_key": "betsy blue-english",
-   "last_key": "ed kear"
+   "size": 1749544,
+   "gzip_size": 353318,
+   "sha256": "e7a785d425ec53cbe996934b5478726269f78af05e0e6617449fe312b360f978",
+   "first_key": "beto kusyairy",
+   "last_key": "ed corbin"
   },
   {
    "path": "data/actors-02.json",
    "records": 2000,
-   "size": 1719039,
-   "gzip_size": 350961,
-   "sha256": "347e3ee8bc1cf6f0d107067f8b2990d70e5d2809342f9e5fbb51efa2da713210",
-   "first_key": "ed o'neill",
-   "last_key": "jack kenny"
+   "size": 1717377,
+   "gzip_size": 350539,
+   "sha256": "231730381e6213834d4918644f7786ca297cc4293f76d57fd9028a34cac0f501",
+   "first_key": "ed gage",
+   "last_key": "jack gwaltney"
   },
   {
    "path": "data/actors-03.json",
    "records": 2000,
-   "size": 1701451,
-   "gzip_size": 338932,
-   "sha256": "a9f2147cf15afcfbfbc9fa6a91d00970212631f762fb5df7823aa5270f3b250d",
-   "first_key": "jack koiid",
-   "last_key": "kuni hashimoto"
+   "size": 1702417,
+   "gzip_size": 339032,
+   "sha256": "4edc0259d18575fc5e1a1c6e5f3cf56b6e42fb1d9b18ea5e242ae048d6c3c51d",
+   "first_key": "jack haven",
+   "last_key": "kunal kohli"
   },
   {
    "path": "data/actors-04.json",
    "records": 2000,
-   "size": 1712075,
-   "gzip_size": 343928,
-   "sha256": "be163ca2b963809d91fbef3347922c07549efe3cb32a1882864f4e6ebe7f7fc5",
-   "first_key": "kunickaa sadanand",
-   "last_key": "mithun jai sankar"
+   "size": 1711086,
+   "gzip_size": 343737,
+   "sha256": "bb18bedad2495c38ab51728a0b5af56b3abb98ad411207d2cf3cbf2b415f75ea",
+   "first_key": "kunal nayyar",
+   "last_key": "mitch oliver"
   },
   {
    "path": "data/actors-05.json",
    "records": 2000,
-   "size": 1656323,
-   "gzip_size": 332974,
-   "sha256": "ccd6fa1a5dc841ae12860ef75d2bbc980fa84b738b62f177713a1bdeb9fed9a5",
-   "first_key": "mitra hajjar",
-   "last_key": "ric roman waugh"
+   "size": 1655425,
+   "gzip_size": 332876,
+   "sha256": "db0a535ba41360650e2109cd7bbf7d435a41bad923b760aafbd5f37c26b851bf",
+   "first_key": "mitchel musso",
+   "last_key": "rhoda williams"
   },
   {
    "path": "data/actors-06.json",
    "records": 2000,
-   "size": 1646654,
-   "gzip_size": 326843,
-   "sha256": "37c50944fba91f5e392927539e6aadac3f4af3fd004ed4efcac014fcfc5923b7",
-   "first_key": "rica matsumoto",
-   "last_key": "suresh rajakumari"
+   "size": 1646832,
+   "gzip_size": 327101,
+   "sha256": "31a5ae6f6b0c85a202388c1e7abefbf63fb892da1e0b2d1bb1a0151ba269d7b5",
+   "first_key": "rhona rees",
+   "last_key": "surapong ploensang"
   },
   {
    "path": "data/actors-07.json",
    "records": 2000,
-   "size": 1877546,
-   "gzip_size": 380724,
-   "sha256": "64b075e4b58130f4fc86db2d4e6a1577234bf2a3e281bae3af41f3b0fb6351bc",
-   "first_key": "suresh triveni",
-   "last_key": "آلیس پیچینلی"
+   "size": 1864905,
+   "gzip_size": 377978,
+   "sha256": "18afc90651160466f2a2a25739e35f057044aca2713c1ab06e0f4398bba2527c",
+   "first_key": "surender reddy",
+   "last_key": "آلوارو مورته"
   },
   {
    "path": "data/actors-08.json",
    "records": 2000,
-   "size": 2782598,
-   "gzip_size": 563745,
-   "sha256": "2a5da065415ff5277fce251202bbea948403f253bef9296a4e7b642dd0920ff2",
-   "first_key": "آلیس کریگ",
-   "last_key": "تسا فرر"
+   "size": 2781160,
+   "gzip_size": 562955,
+   "sha256": "1c596735271acea4b503dba843965d36593cbafec2dd42ae31857106d55b5f78",
+   "first_key": "آلون آباوتبول",
+   "last_key": "تریسا کارپیو"
   },
   {
    "path": "data/actors-09.json",
    "records": 2000,
-   "size": 2710552,
-   "gzip_size": 543311,
-   "sha256": "6e57d4445fb67bc31afa202bb7b77345b5a1bc3abfd483e8fab5e354a5f62c95",
-   "first_key": "تسا پار",
-   "last_key": "روان بلانچارد"
+   "size": 2715272,
+   "gzip_size": 544778,
+   "sha256": "4a278e7c5ded59d53c1bc23436d10e879133031fe4533d76d2d342c4bed9d808",
+   "first_key": "تریستان اوجوا",
+   "last_key": "رندی رودریگز"
   },
   {
    "path": "data/actors-10.json",
    "records": 2000,
-   "size": 2683290,
-   "gzip_size": 542033,
-   "sha256": "b7078614952860ca673f3af1bc8f749fc90cb610155b54ade365f4275847f9bb",
-   "first_key": "روبرت فورستر",
-   "last_key": "مایکل مککل"
+   "size": 2679769,
+   "gzip_size": 541270,
+   "sha256": "840d903bffb0112f724c5c9cfd0aada4164d2788c10a44b2460c2e86c1ad25be",
+   "first_key": "رندی رینی",
+   "last_key": "مایکل سیرو"
   },
   {
    "path": "data/actors-11.json",
    "records": 2000,
-   "size": 2638191,
-   "gzip_size": 532265,
-   "sha256": "53fc2200208a36687efd41bf47f5347f4c3d8dc850c42df84b479eee45ae4d9e",
-   "first_key": "مایکل میز",
-   "last_key": "کری آرمسترانگ"
+   "size": 2643987,
+   "gzip_size": 533313,
+   "sha256": "a85ffef5531dac42fcf294e21b26b4d27c3861e9e39a5fa88d6adf0784c79bcd",
+   "first_key": "مایکل سیمینو",
+   "last_key": "کرتی سورش"
   },
   {
    "path": "data/actors-12.json",
-   "records": 1726,
-   "size": 2158051,
-   "gzip_size": 435385,
-   "sha256": "7c547cffbc6c29c025160e0b26633c7bea6ba56dba33c879d20cf64a17dcaa2e",
-   "first_key": "کری الویس",
+   "records": 1740,
+   "size": 2174388,
+   "gzip_size": 438606,
+   "sha256": "e9cd9ca9e327df904bd7475efaa3a87d4f49031671fac0eb2755ee3c4d1c675b",
+   "first_key": "کرستی بارتولو",
    "last_key": "황지아"
   },
   {
    "path": "data/genres.json",
    "records": 121,
    "size": 6154,
-   "gzip_size": 1161,
-   "sha256": "0a3e9d3640cf7107b756b962b9c719433d2931028813bf35f793fe9b5fcea31f"
+   "gzip_size": 1160,
+   "sha256": "8b0b7d532ef16f96ffddc65ec8ab0f8006c91bf74009c12ef3a132c2cf420894"
   }
  ],
  "image_sets": {
@@ -229,8 +229,8 @@
    "width": 342,
    "format": "webp-q75",
    "shard_count": 256,
-   "files": 4583,
-   "total_size": 116527600,
+   "files": 4585,
+   "total_size": 116580428,
    "shards": [
     {
      "idx": 10,
@@ -2020,9 +2020,9 @@
     {
      "idx": 265,
      "path": "images/posters342-265.zip",
-     "count": 15,
-     "size": 400576,
-     "sha256": "f68dfcf3c601e20a154f57bc8380ba4b3eafc908c2ec436cd358984de25aa47d"
+     "count": 17,
+     "size": 453404,
+     "sha256": "56e7c781594f674777070d0df07ba0751fd265d6d4fdb390a2effbeb123ce8a1"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -2032,8 +2032,8 @@
    "width": 500,
    "format": "webp-q75",
    "shard_count": 256,
-   "files": 4583,
-   "total_size": 213352554,
+   "files": 4585,
+   "total_size": 213446568,
    "shards": [
     {
      "idx": 10,
@@ -3823,9 +3823,9 @@
     {
      "idx": 265,
      "path": "images/posters500-265.zip",
-     "count": 15,
-     "size": 715274,
-     "sha256": "1671a6c89cc4bcf565cffb9e675c4046a4cf601c72d6f1c1b82331fe87017c9d"
+     "count": 17,
+     "size": 809288,
+     "sha256": "70a124542a72f34c8814c00d16bb9ba4e13cb8555e53af52b6668a9971524be1"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -5888,5 +5888,5 @@
    }
   }
  },
- "total_size": 486348805
+ "total_size": 486503946
 }
