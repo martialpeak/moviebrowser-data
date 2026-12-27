@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "version": "90c51ff2c401c406",
- "generated_at": "2026-12-27T08:45:54.515077+00:00",
+ "version": "a015d547730ec48d",
+ "generated_at": "2026-12-27T19:46:22.085849+00:00",
  "counts": {
-  "movies": 4607,
+  "movies": 4797,
   "actors": 25822,
-  "movies_with_poster": 4607,
+  "movies_with_poster": 4797,
   "actors_with_photo": 21330
  },
  "data_files": [
@@ -92,12 +92,12 @@
   },
   {
    "path": "data/movies-09.json",
-   "records": 107,
-   "size": 115976,
-   "gzip_size": 29503,
-   "sha256": "cbd4bde23447b24c2ef9d08eed7207b82b873a4223c6b786fbbfc52d93306ee8",
+   "records": 297,
+   "size": 286415,
+   "gzip_size": 59416,
+   "sha256": "e103cea0006968714725e766b19b3e893872fb15ae0950eb3cb9329b69ddea27",
    "first_key": 4702,
-   "last_key": 4808
+   "last_key": 4998
   },
   {
    "path": "data/actors-00.json",
@@ -218,19 +218,19 @@
   },
   {
    "path": "data/genres.json",
-   "records": 122,
-   "size": 6204,
-   "gzip_size": 1171,
-   "sha256": "cc6f0a2b864801dd10699928f7d7319c0008e46f0c73dd249a584972001a227a"
+   "records": 139,
+   "size": 6883,
+   "gzip_size": 1335,
+   "sha256": "2bdd3f3b10de3fd1945fadd28aa2e4fa3eec90fbc05d6cb72dd4d7dc2610344c"
   }
  ],
  "image_sets": {
   "posters342": {
    "width": 342,
    "format": "webp-q75",
-   "shard_count": 258,
-   "files": 4607,
-   "total_size": 117116480,
+   "shard_count": 268,
+   "files": 4797,
+   "total_size": 121466994,
    "shards": [
     {
      "idx": 10,
@@ -2034,9 +2034,79 @@
     {
      "idx": 267,
      "path": "images/posters342-267.zip",
-     "count": 3,
-     "size": 54778,
-     "sha256": "33c3f7e744022dfa33bc12f4fc4f3f1f4f2d5f4669e9e38e9fbd5d9e2edc87c9"
+     "count": 18,
+     "size": 385434,
+     "sha256": "bd0268c59d9dfbbcafc8e2b11d313e961e540c646e5fd093511fcb0dfb37fcbf"
+    },
+    {
+     "idx": 268,
+     "path": "images/posters342-268.zip",
+     "count": 18,
+     "size": 402974,
+     "sha256": "a0d2e1947b7939d2fc55cb5d390de456949b38cce61cf3ac19ac326453eb545d"
+    },
+    {
+     "idx": 269,
+     "path": "images/posters342-269.zip",
+     "count": 18,
+     "size": 377100,
+     "sha256": "88c0d3117183915e45cd83d487d390d466bea7ba44d255d0a4be25e4e86dd54c"
+    },
+    {
+     "idx": 270,
+     "path": "images/posters342-270.zip",
+     "count": 18,
+     "size": 363378,
+     "sha256": "faa079c6ee299c5acfba7492952a9c277f81e91856758b3c163b9dd7044ea789"
+    },
+    {
+     "idx": 271,
+     "path": "images/posters342-271.zip",
+     "count": 18,
+     "size": 387828,
+     "sha256": "04232abdaf487257b340bf353a734adc4e4a1c4aa0922f6d7c24809d8dfe6e19"
+    },
+    {
+     "idx": 272,
+     "path": "images/posters342-272.zip",
+     "count": 18,
+     "size": 405518,
+     "sha256": "15a56216cb98af5a04d56db986f1af8e1704a0e152b77c5bf2514514248b9637"
+    },
+    {
+     "idx": 273,
+     "path": "images/posters342-273.zip",
+     "count": 18,
+     "size": 372374,
+     "sha256": "d65a8d23cf7641c767d1cf3999764b78fced792a3e050e253f447a2515865e05"
+    },
+    {
+     "idx": 274,
+     "path": "images/posters342-274.zip",
+     "count": 18,
+     "size": 462158,
+     "sha256": "a7f42e5e96c15f419be5346dd066057b89155f6acf936207529f6ad952babffb"
+    },
+    {
+     "idx": 275,
+     "path": "images/posters342-275.zip",
+     "count": 18,
+     "size": 473768,
+     "sha256": "af0e723fa4a56aae3894f34c54ac0b0bf07880101512f0fc0519547fe0e15ea9"
+    },
+    {
+     "idx": 276,
+     "path": "images/posters342-276.zip",
+     "count": 18,
+     "size": 440034,
+     "sha256": "4b0ddbbf51857ad7d68a2339d419b911340557431d10db169dbffe253b948b92"
+    },
+    {
+     "idx": 277,
+     "path": "images/posters342-277.zip",
+     "count": 13,
+     "size": 334726,
+     "sha256": "15d88bfe9d38b9f8883473c93e77ec65e695b33479af047e80f7e6b6d0051227"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -2045,9 +2115,9 @@
   "posters500": {
    "width": 500,
    "format": "webp-q75",
-   "shard_count": 258,
-   "files": 4607,
-   "total_size": 214407628,
+   "shard_count": 268,
+   "files": 4797,
+   "total_size": 221998650,
    "shards": [
     {
      "idx": 10,
@@ -3851,9 +3921,79 @@
     {
      "idx": 267,
      "path": "images/posters500-267.zip",
-     "count": 3,
-     "size": 104048,
-     "sha256": "b8ca21451ab3ffe2f8c015f1fe04c072cea01aa011faddf0b68339636656706b"
+     "count": 18,
+     "size": 630744,
+     "sha256": "4aa88d1d8bdd25956c339e580e3ffbf602d072f00d51f5614bb80c9a9827e72a"
+    },
+    {
+     "idx": 268,
+     "path": "images/posters500-268.zip",
+     "count": 18,
+     "size": 752490,
+     "sha256": "15a7bd0c2226a6c40795172e50d1a3f54b4e14e0deccc091e2ac9ea05697516a"
+    },
+    {
+     "idx": 269,
+     "path": "images/posters500-269.zip",
+     "count": 18,
+     "size": 723422,
+     "sha256": "b31fa2a1031bd057fa20b415a5d0fb01ff92aca79a1cfec6728e4cdd03e895a9"
+    },
+    {
+     "idx": 270,
+     "path": "images/posters500-270.zip",
+     "count": 18,
+     "size": 677654,
+     "sha256": "c9e45e805b82e2fa82ba4747e57d2bfb2eb3025ec829b35fa8f24c63e065675b"
+    },
+    {
+     "idx": 271,
+     "path": "images/posters500-271.zip",
+     "count": 18,
+     "size": 648936,
+     "sha256": "9cdc15aa8f568832fc956c853b08b2ffacb3984937b7245ccf5da0ad5ba23621"
+    },
+    {
+     "idx": 272,
+     "path": "images/posters500-272.zip",
+     "count": 18,
+     "size": 733818,
+     "sha256": "42e59ffd5c025e7ccc02064f31643b21b8eeb864db3dfff8046b022e78ba2eae"
+    },
+    {
+     "idx": 273,
+     "path": "images/posters500-273.zip",
+     "count": 18,
+     "size": 672506,
+     "sha256": "41d4266de2f0cf228c3ea7779c1da270208558f17af7a2c1026c55ed2502f128"
+    },
+    {
+     "idx": 274,
+     "path": "images/posters500-274.zip",
+     "count": 18,
+     "size": 687228,
+     "sha256": "e7b0f3f0155f8a0bf139b8d6a93beca7e5ba9a822538bb0c5fd462caf021369d"
+    },
+    {
+     "idx": 275,
+     "path": "images/posters500-275.zip",
+     "count": 18,
+     "size": 780252,
+     "sha256": "952c0e96ca76a014ebb50dbdb2563765c56249665fc47c2b7caf61cf209e1e5d"
+    },
+    {
+     "idx": 276,
+     "path": "images/posters500-276.zip",
+     "count": 18,
+     "size": 787376,
+     "sha256": "78e34608d207ea4167c4aa90c5eb82f5a467cec1616a759fb0856d1f3a403865"
+    },
+    {
+     "idx": 277,
+     "path": "images/posters500-277.zip",
+     "count": 13,
+     "size": 600644,
+     "sha256": "315e53c0b6f048022f3b8d0acf552dc8c67e9877b7c004fcf458e5cf2b1f7b0b"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -5916,5 +6056,5 @@
    }
   }
  },
- "total_size": 488062852
+ "total_size": 500175506
 }
