@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "version": "ed9d79674785028c",
- "generated_at": "2026-12-28T18:09:27.531387+00:00",
+ "version": "8aab54357d4fcc45",
+ "generated_at": "2026-12-29T09:05:22.369280+00:00",
  "counts": {
   "movies": 4874,
   "actors": 25822,
-  "movies_with_poster": 4872,
+  "movies_with_poster": 4874,
   "actors_with_photo": 21330
  },
  "data_files": [
@@ -93,9 +93,9 @@
   {
    "path": "data/movies-09.json",
    "records": 374,
-   "size": 389068,
-   "gzip_size": 82721,
-   "sha256": "1116eb756ca1bcee47e8ddcf5af72b23662a1971bf759dbb3deabfd957f5728d",
+   "size": 390827,
+   "gzip_size": 83279,
+   "sha256": "6f7cc617a4a411496adb9581b0b003be3b01d9f1fd6921eecdbae7d63a1fd902",
    "first_key": 4702,
    "last_key": 5075
   },
@@ -219,9 +219,9 @@
   {
    "path": "data/genres.json",
    "records": 143,
-   "size": 7145,
+   "size": 7146,
    "gzip_size": 1384,
-   "sha256": "c87f0bffc5c55f467af3777faddcfde18b5619827b2e9a82ece53fcab17b320d"
+   "sha256": "8dfb6d364034cf27eff035f080f108ee08543adc597a70f64ed04998ee19cccb"
   }
  ],
  "image_sets": {
@@ -229,8 +229,8 @@
    "width": 342,
    "format": "webp-q75",
    "shard_count": 272,
-   "files": 4872,
-   "total_size": 123296210,
+   "files": 4874,
+   "total_size": 123347520,
    "shards": [
     {
      "idx": 10,
@@ -2118,9 +2118,9 @@
     {
      "idx": 279,
      "path": "images/posters342-279.zip",
-     "count": 16,
-     "size": 359716,
-     "sha256": "9ba8cce0663512ef032a797aa62854a16d9ec6447e580211c6cc630eac06f982"
+     "count": 18,
+     "size": 411026,
+     "sha256": "d63d8786bab0c7fef818e336423ee99726872e0bfe23ea1f32e4de44a9e99e66"
     },
     {
      "idx": 280,
@@ -2144,8 +2144,8 @@
    "width": 500,
    "format": "webp-q75",
    "shard_count": 272,
-   "files": 4872,
-   "total_size": 224469684,
+   "files": 4874,
+   "total_size": 224545764,
    "shards": [
     {
      "idx": 10,
@@ -4033,9 +4033,9 @@
     {
      "idx": 279,
      "path": "images/posters500-279.zip",
-     "count": 16,
-     "size": 496174,
-     "sha256": "cb7a5752a0a5a99a35784e5222576407eb251c677512d0d592bd432652c93f81"
+     "count": 18,
+     "size": 572254,
+     "sha256": "54f650a3731c2697ae0dcdf1fc2ccf15d827b41d44aa6aa59fa9c69bae56fb5b"
     },
     {
      "idx": 280,
@@ -6112,5 +6112,5 @@
    }
   }
  },
- "total_size": 504578438
+ "total_size": 504707588
 }
