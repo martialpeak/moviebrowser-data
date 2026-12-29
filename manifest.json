@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "version": "75c83b844e932b4d",
- "generated_at": "2026-12-29T09:35:03.096423+00:00",
+ "version": "6cc11e7326d00ce6",
+ "generated_at": "2026-12-29T09:35:45.869530+00:00",
  "counts": {
   "movies": 4874,
   "actors": 25822,
@@ -230,7 +230,7 @@
    "format": "webp-q75",
    "shard_count": 272,
    "files": 4874,
-   "total_size": 123347520,
+   "total_size": 123338900,
    "shards": [
     {
      "idx": 10,
@@ -2070,8 +2070,8 @@
      "idx": 272,
      "path": "images/posters342-272.zip",
      "count": 18,
-     "size": 405518,
-     "sha256": "15a56216cb98af5a04d56db986f1af8e1704a0e152b77c5bf2514514248b9637"
+     "size": 396898,
+     "sha256": "5638db64e0b2350617971b9525a10af2f38c67fb3d26c3fb2f0612779622cd29"
     },
     {
      "idx": 273,
@@ -2145,7 +2145,7 @@
    "format": "webp-q75",
    "shard_count": 272,
    "files": 4874,
-   "total_size": 224545764,
+   "total_size": 224526864,
    "shards": [
     {
      "idx": 10,
@@ -3985,8 +3985,8 @@
      "idx": 272,
      "path": "images/posters500-272.zip",
      "count": 18,
-     "size": 733818,
-     "sha256": "42e59ffd5c025e7ccc02064f31643b21b8eeb864db3dfff8046b022e78ba2eae"
+     "size": 714918,
+     "sha256": "d0bea87b53f4eba59c3186d0b37364b31d52e25fbae9c2b2206d811dc9504374"
     },
     {
      "idx": 273,
@@ -6112,5 +6112,5 @@
    }
   }
  },
- "total_size": 504707737
+ "total_size": 504680217
 }
