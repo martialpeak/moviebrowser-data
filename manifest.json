@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "version": "8aab54357d4fcc45",
- "generated_at": "2026-12-29T09:05:22.369280+00:00",
+ "version": "75c83b844e932b4d",
+ "generated_at": "2026-12-29T09:35:03.096423+00:00",
  "counts": {
   "movies": 4874,
   "actors": 25822,
@@ -48,9 +48,9 @@
   {
    "path": "data/movies-04.json",
    "records": 500,
-   "size": 1183059,
-   "gzip_size": 279942,
-   "sha256": "1db1605c8e6de2a702dc4738faeac8dfad52be52160ffecb04de344c40f7c4bf",
+   "size": 1183080,
+   "gzip_size": 279963,
+   "sha256": "90f986bade1127798471ea96cd10ff065526420292f900bec227219db09c897e",
    "first_key": 2195,
    "last_key": 2694
   },
@@ -84,18 +84,18 @@
   {
    "path": "data/movies-08.json",
    "records": 500,
-   "size": 1075560,
-   "gzip_size": 250849,
-   "sha256": "e448f561336f5c80699fd239a0a3917cad8ce322048cac9762998eec155523a4",
+   "size": 1075573,
+   "gzip_size": 250821,
+   "sha256": "e185bd9dd500f0b291427b79ebfac889f0c128fc2b9fb79b2431b03b0f05bc83",
    "first_key": 4195,
    "last_key": 4701
   },
   {
    "path": "data/movies-09.json",
    "records": 374,
-   "size": 390827,
-   "gzip_size": 83279,
-   "sha256": "6f7cc617a4a411496adb9581b0b003be3b01d9f1fd6921eecdbae7d63a1fd902",
+   "size": 390942,
+   "gzip_size": 83437,
+   "sha256": "3e4577139d1e871257cf4e7291968cd296c766cb8ff42274fdceb76d4d622c9b",
    "first_key": 4702,
    "last_key": 5075
   },
@@ -220,8 +220,8 @@
    "path": "data/genres.json",
    "records": 143,
    "size": 7146,
-   "gzip_size": 1384,
-   "sha256": "8dfb6d364034cf27eff035f080f108ee08543adc597a70f64ed04998ee19cccb"
+   "gzip_size": 1380,
+   "sha256": "9fd3daf59332a3067703de045539bcc90c12732fbd585ae1a75eaa3d6638aa20"
   }
  ],
  "image_sets": {
@@ -6112,5 +6112,5 @@
    }
   }
  },
- "total_size": 504707588
+ "total_size": 504707737
 }
