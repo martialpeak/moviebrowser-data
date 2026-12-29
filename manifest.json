@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "version": "6cc11e7326d00ce6",
- "generated_at": "2026-12-29T09:35:45.869530+00:00",
+ "version": "84b24300c0fc9706",
+ "generated_at": "2026-12-29T10:13:35.708217+00:00",
  "counts": {
-  "movies": 4874,
-  "actors": 25822,
-  "movies_with_poster": 4874,
+  "movies": 4879,
+  "actors": 25838,
+  "movies_with_poster": 4879,
   "actors_with_photo": 21330
  },
  "data_files": [
@@ -75,9 +75,9 @@
   {
    "path": "data/movies-07.json",
    "records": 500,
-   "size": 1401614,
-   "gzip_size": 338863,
-   "sha256": "42e7df3a7ab303d0d16c3c6dbf04a58773ec82e3fe946ee185307349366cd2b1",
+   "size": 1401615,
+   "gzip_size": 338865,
+   "sha256": "f4938e380f949e321dea83058092b1cafe40634289940922b3ce518c7dc72b59",
    "first_key": 3695,
    "last_key": 4194
   },
@@ -92,145 +92,145 @@
   },
   {
    "path": "data/movies-09.json",
-   "records": 374,
-   "size": 390942,
-   "gzip_size": 83437,
-   "sha256": "3e4577139d1e871257cf4e7291968cd296c766cb8ff42274fdceb76d4d622c9b",
+   "records": 379,
+   "size": 396741,
+   "gzip_size": 85027,
+   "sha256": "64f11eaa4919223315b5f88caafc33caa5ba8874bc06d3329c186fcfce7fd157",
    "first_key": 4702,
-   "last_key": 5075
+   "last_key": 5080
   },
   {
    "path": "data/actors-00.json",
    "records": 2000,
-   "size": 1669190,
-   "gzip_size": 335351,
-   "sha256": "953bceef8e2725560d4bb6d4037489770d04655a2f2ae4cfd14604575c7e367b",
+   "size": 1667068,
+   "gzip_size": 334770,
+   "sha256": "6e34fc9116ecf6fb5af25607feb866a32fe6bf8d8f0f575f3c54fc4fc6f95aed",
    "first_key": "'maina' m. poovitha",
-   "last_key": "beth bowersox"
+   "last_key": "bertrand xavier corbi"
   },
   {
    "path": "data/actors-01.json",
    "records": 2000,
-   "size": 1742649,
-   "gzip_size": 351513,
-   "sha256": "1bb855ea9879ab6d1d3659ed38a8f5e978b747252c75a54ae01da0712be7333d",
-   "first_key": "beth depatie",
-   "last_key": "e ji hunter"
+   "size": 1744113,
+   "gzip_size": 351914,
+   "sha256": "3bd3f0e025c32fec33698620b469482c6a3fd4639e82182f0d44fc8e59a0bc5a",
+   "first_key": "beruce khan",
+   "last_key": "désiré mia"
   },
   {
    "path": "data/actors-02.json",
    "records": 2000,
-   "size": 1714584,
-   "gzip_size": 349788,
-   "sha256": "1a9138048770a4ce0b937e868fc598ce24d697d4c7ee17c8b055afae855da49d",
-   "first_key": "e. g. daily",
-   "last_key": "j.j. perry"
+   "size": 1713039,
+   "gzip_size": 349391,
+   "sha256": "51d4895b2b55fd38d944791862957d7729dca4e2af07798a133914006d69b446",
+   "first_key": "désirée giorgetti",
+   "last_key": "j. p. dutta"
   },
   {
    "path": "data/actors-03.json",
    "records": 2000,
-   "size": 1697326,
-   "gzip_size": 337793,
-   "sha256": "c4581d32d1c5e45b96d69ac4aa2a259bc7bb61e95a128ae4534a5c6795dcea46",
-   "first_key": "j.r. ramirez",
-   "last_key": "kristen schaal"
+   "size": 1695074,
+   "gzip_size": 337272,
+   "sha256": "84efd5ff284f52408ede4342e87679b5d36736d1a7e515150e40c976ae7da091",
+   "first_key": "j.b. moore",
+   "last_key": "kristen anderson-lopez"
   },
   {
    "path": "data/actors-04.json",
    "records": 2000,
-   "size": 1706848,
-   "gzip_size": 342382,
-   "sha256": "24677a90a85d4138b785c23763dff53c90d0586e4ea5eb697d62ca58710009dc",
-   "first_key": "kristian bruun",
-   "last_key": "mindy cohn"
+   "size": 1707762,
+   "gzip_size": 342505,
+   "sha256": "1f1038eb7e81e744a57cb095a18960d30f40d51894901c6197ca1c865f05d2f4",
+   "first_key": "kristen ariza",
+   "last_key": "min bahadur bham"
   },
   {
    "path": "data/actors-05.json",
    "records": 2000,
-   "size": 1655558,
-   "gzip_size": 332907,
-   "sha256": "01396ae2f087b1d3efa7789eb3377e540b1695b5bce18a33595252697b311748",
-   "first_key": "mindy seeger",
-   "last_key": "ren tianye"
+   "size": 1655053,
+   "gzip_size": 332909,
+   "sha256": "85ffbd82117a1032abc09a85b53cba32c462188dc47211a50ccab924cf661b1b",
+   "first_key": "min kim",
+   "last_key": "reilly dolman"
   },
   {
    "path": "data/actors-06.json",
    "records": 2000,
-   "size": 1646684,
-   "gzip_size": 327062,
-   "sha256": "d57122cb1a874bc4ec992340a58fb18fa6c7e44ff9e5d53b4a28e8d24f2aa6f2",
-   "first_key": "ren vatabeh",
-   "last_key": "suhasini mulay"
+   "size": 1645701,
+   "gzip_size": 326842,
+   "sha256": "0d3ced6561fab8389acd4af24a02167fc2d9666297cc3e9e9bbb5f02ed738b2f",
+   "first_key": "reinaldo marcus green",
+   "last_key": "sudheer babu"
   },
   {
    "path": "data/actors-07.json",
    "records": 2000,
-   "size": 1795895,
-   "gzip_size": 362504,
-   "sha256": "c30ee3cc141353fb9ec205792faf901153c2f8e8eac5fd6780dde172e252ef43",
-   "first_key": "suhasinni kumaran",
-   "last_key": "آز پرکینس"
+   "size": 1785181,
+   "gzip_size": 360114,
+   "sha256": "5c8a072f95e097409ac6cd0cde5a181d783452e9fc05a2f6b111910ffa0cf328",
+   "first_key": "sudheer paravoor",
+   "last_key": "آری گرینر"
   },
   {
    "path": "data/actors-08.json",
    "records": 2000,
-   "size": 2801546,
-   "gzip_size": 567855,
-   "sha256": "c965624fec2e392bac064943391f99dc5233183ac51b47b0a6ae8c94cee8be04",
-   "first_key": "آزاده صمدی",
-   "last_key": "تاکتو تاناکا"
+   "size": 2806005,
+   "gzip_size": 568895,
+   "sha256": "12c098ab87e93ba65a836978e490654c2c8b021c1f93015db0a4e7856963149c",
+   "first_key": "آریا استارک",
+   "last_key": "تانیا وینسنت"
   },
   {
    "path": "data/actors-09.json",
    "records": 2000,
-   "size": 2718371,
-   "gzip_size": 545504,
-   "sha256": "0b01aaf14958c70589382bcc19f17a960c1bf6d434b6f76a1c8912d8919d4e92",
-   "first_key": "تاکرو ساتو",
-   "last_key": "رایان کر"
+   "size": 2712979,
+   "gzip_size": 544166,
+   "sha256": "fe06a9f0a64e8a45a00503c3bf314cc8921a8fb10ba24ee69aef6dbf43f44ead",
+   "first_key": "تانیت فینیکس",
+   "last_key": "رایان رابینز"
   },
   {
    "path": "data/actors-10.json",
    "records": 2000,
-   "size": 2667522,
-   "gzip_size": 539090,
-   "sha256": "8c2527e248bf3770eeb0668e47530799245f757565128ad29d040e79544f2a25",
-   "first_key": "رایان کرگو",
-   "last_key": "مایلز کلوهسی"
+   "size": 2666426,
+   "gzip_size": 538785,
+   "sha256": "61e6b6100df911131fb80c081eac793c0ce8bc1f27fcb72c2647162f6b5019ac",
+   "first_key": "رایان ردموند",
+   "last_key": "مای شیراایشی"
   },
   {
    "path": "data/actors-11.json",
    "records": 2000,
-   "size": 2652043,
-   "gzip_size": 534944,
-   "sha256": "318b443886cf81cf3887802a9414238f50ebb86944d4b6eaf6105d67e7cf6b5f",
-   "first_key": "مایلز گوتیرز رایلی",
-   "last_key": "کامیللا بل"
+   "size": 2656819,
+   "gzip_size": 536118,
+   "sha256": "f6bd37be8de96bfb7cf26872f55c98b545814f5b202227c811c3eecd1b8bd07f",
+   "first_key": "مای کات وی",
+   "last_key": "کالین کوئین"
   },
   {
    "path": "data/actors-12.json",
-   "records": 1822,
-   "size": 2280296,
-   "gzip_size": 459531,
-   "sha256": "b955189fa488accf9c929a877c9b7e8db8b52a64b79d690d3565d88ebe037150",
-   "first_key": "کامیللا سِمینو فاورو",
+   "records": 1838,
+   "size": 2299977,
+   "gzip_size": 463290,
+   "sha256": "ffb72eb8d0189eb0ee4bcc294e05a039533e3e1eb8927a8a28a92b0298eeb849",
+   "first_key": "کالین کوت",
    "last_key": "황지아"
   },
   {
    "path": "data/genres.json",
    "records": 143,
-   "size": 7146,
-   "gzip_size": 1380,
-   "sha256": "9fd3daf59332a3067703de045539bcc90c12732fbd585ae1a75eaa3d6638aa20"
+   "size": 7147,
+   "gzip_size": 1383,
+   "sha256": "6fa2572b16d348d30c06437a8ae163cac855a8e1594296e5268f14bfbe80840b"
   }
  ],
  "image_sets": {
   "posters342": {
    "width": 342,
    "format": "webp-q75",
-   "shard_count": 272,
-   "files": 4874,
-   "total_size": 123338900,
+   "shard_count": 273,
+   "files": 4879,
+   "total_size": 123449100,
    "shards": [
     {
      "idx": 10,
@@ -2135,6 +2135,13 @@
      "count": 18,
      "size": 536096,
      "sha256": "2f4e41bda184cd3300639c2655471bec179c22bf43395ed6b438fd533e79602e"
+    },
+    {
+     "idx": 282,
+     "path": "images/posters342-282.zip",
+     "count": 5,
+     "size": 110200,
+     "sha256": "4543bedd5a6299b657262d0ea729b8d1aac03074289392930e32867a00a2b7b5"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -2143,9 +2150,9 @@
   "posters500": {
    "width": 500,
    "format": "webp-q75",
-   "shard_count": 272,
-   "files": 4874,
-   "total_size": 224526864,
+   "shard_count": 273,
+   "files": 4879,
+   "total_size": 224724344,
    "shards": [
     {
      "idx": 10,
@@ -4050,6 +4057,13 @@
      "count": 18,
      "size": 910142,
      "sha256": "60e9babd827608bcf9327ec9389d3656a63f845cb082dc83d4e2b538bd06f614"
+    },
+    {
+     "idx": 282,
+     "path": "images/posters500-282.zip",
+     "count": 5,
+     "size": 197480,
+     "sha256": "407ce384e68b30adc2186bde4eadd9dca9f243d6fa34aa2325346f7ecb9e2c88"
     }
    ],
    "shard_rule": "movie_id // 18",
@@ -6112,5 +6126,5 @@
    }
   }
  },
- "total_size": 504680217
+ "total_size": 505000383
 }
