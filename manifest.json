@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "version": "2c3f440da2443c03",
- "generated_at": "2026-12-29T14:02:27.423082+00:00",
+ "version": "5e5a232fe9dd487d",
+ "generated_at": "2026-12-29T14:07:09.117528+00:00",
  "counts": {
   "movies": 4879,
   "actors": 25838,
@@ -39,9 +39,9 @@
   {
    "path": "data/movies-03.json",
    "records": 500,
-   "size": 1619000,
-   "gzip_size": 436371,
-   "sha256": "da8231cde41da5bcbcbe0631994ae721f1a32434298d66fb980867bc70282482",
+   "size": 1619035,
+   "gzip_size": 436433,
+   "sha256": "6636d9f2e44f08af73ae991a8c05481b1e5ea31e1238bf8a7e3b5ab97bde5c15",
    "first_key": 1692,
    "last_key": 2194
   },
@@ -221,7 +221,7 @@
    "records": 143,
    "size": 7147,
    "gzip_size": 1384,
-   "sha256": "613e201f5a0edfe91ea4afc123c29a96a17a7bc7a850ea961d4398853e70cca4"
+   "sha256": "3bda433a1ffa8576ea1cbd3125778bb4051e45e09222d761e37b0435e5b0da5d"
   }
  ],
  "image_sets": {
@@ -6126,5 +6126,5 @@
    }
   }
  },
- "total_size": 505007217
+ "total_size": 505007252
 }
